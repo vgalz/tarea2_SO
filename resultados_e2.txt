@@ -1,0 +1,1765 @@
+======================================================================
+TAREA 2 - E2: COSTO DE SINCRONIZACION Y ANALISIS
+======================================================================
+Comparacion: cond escritores (mutex/condition_variable) vs atomic escritores.
+Traza: desactivada mediante notraza.
+Repeticiones por modo y configuracion: 5.
+Total esperado: 50 ejecuciones.
+
+Configuraciones:
+  L=1 E=1 K=20    dur_lec_us=500  dur_esc_us=500
+  L=6 E=2 K=100   dur_lec_us=200  dur_esc_us=500
+  L=2 E=6 K=100   dur_lec_us=500  dur_esc_us=200
+  L=8 E=8 K=10000 dur_lec_us=0    dur_esc_us=0
+  L=8 E=1 K=200   dur_lec_us=1000 dur_esc_us=100
+
+Cada bloque RUN contiene los resultados de una ejecucion individual.
+Al final se incluyen los promedios de las cinco repeticiones de cada caso.
+Los tiempos corresponden al equipo donde se ejecuto este script.
+======================================================================
+
+----------------------------------------------------------------------
+RUN 1/50 | modo=cond | politica=escritores | L=1 E=1 K=20 dur_lec_us=500 dur_esc_us=500 | repeticion=1/5
+Comando: ./rw cond escritores 1 1 20 500 500 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 1
+hebras escritoras: 1
+operaciones por hebra: 20
+operaciones totales: 40
+version final: 20
+doble_version final: 40
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.023987
+tiempo CPU (s): 0.001153
+solicitudes medidas lectoras: 20
+espera promedio lectoras (us): 600.177
+espera maxima lectoras (us): 11999.604
+solicitudes medidas escritoras: 20
+espera promedio escritoras (us): 28.772
+espera maxima escritoras (us): 572.716
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 2/50 | modo=cond | politica=escritores | L=1 E=1 K=20 dur_lec_us=500 dur_esc_us=500 | repeticion=2/5
+Comando: ./rw cond escritores 1 1 20 500 500 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 1
+hebras escritoras: 1
+operaciones por hebra: 20
+operaciones totales: 40
+version final: 20
+doble_version final: 40
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.024284
+tiempo CPU (s): 0.000918
+solicitudes medidas lectoras: 20
+espera promedio lectoras (us): 623.887
+espera maxima lectoras (us): 12475.449
+solicitudes medidas escritoras: 20
+espera promedio escritoras (us): 30.561
+espera maxima escritoras (us): 608.574
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 3/50 | modo=cond | politica=escritores | L=1 E=1 K=20 dur_lec_us=500 dur_esc_us=500 | repeticion=3/5
+Comando: ./rw cond escritores 1 1 20 500 500 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 1
+hebras escritoras: 1
+operaciones por hebra: 20
+operaciones totales: 40
+version final: 20
+doble_version final: 40
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.023770
+tiempo CPU (s): 0.000955
+solicitudes medidas lectoras: 20
+espera promedio lectoras (us): 600.443
+espera maxima lectoras (us): 12006.490
+solicitudes medidas escritoras: 20
+espera promedio escritoras (us): 31.539
+espera maxima escritoras (us): 627.684
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 4/50 | modo=cond | politica=escritores | L=1 E=1 K=20 dur_lec_us=500 dur_esc_us=500 | repeticion=4/5
+Comando: ./rw cond escritores 1 1 20 500 500 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 1
+hebras escritoras: 1
+operaciones por hebra: 20
+operaciones totales: 40
+version final: 20
+doble_version final: 40
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.023699
+tiempo CPU (s): 0.000732
+solicitudes medidas lectoras: 20
+espera promedio lectoras (us): 594.989
+espera maxima lectoras (us): 11897.367
+solicitudes medidas escritoras: 20
+espera promedio escritoras (us): 30.157
+espera maxima escritoras (us): 601.323
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 5/50 | modo=cond | politica=escritores | L=1 E=1 K=20 dur_lec_us=500 dur_esc_us=500 | repeticion=5/5
+Comando: ./rw cond escritores 1 1 20 500 500 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 1
+hebras escritoras: 1
+operaciones por hebra: 20
+operaciones totales: 40
+version final: 20
+doble_version final: 40
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.024560
+tiempo CPU (s): 0.000811
+solicitudes medidas lectoras: 20
+espera promedio lectoras (us): 605.081
+espera maxima lectoras (us): 12099.052
+solicitudes medidas escritoras: 20
+espera promedio escritoras (us): 29.661
+espera maxima escritoras (us): 591.461
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 6/50 | modo=atomic | politica=escritores | L=1 E=1 K=20 dur_lec_us=500 dur_esc_us=500 | repeticion=1/5
+Comando: ./rw atomic escritores 1 1 20 500 500 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 1
+hebras escritoras: 1
+operaciones por hebra: 20
+operaciones totales: 40
+version final: 20
+doble_version final: 40
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.023568
+tiempo CPU (s): 0.017984
+solicitudes medidas lectoras: 20
+espera promedio lectoras (us): 584.264
+espera maxima lectoras (us): 3454.617
+solicitudes medidas escritoras: 20
+espera promedio escritoras (us): 291.688
+espera maxima escritoras (us): 609.189
+intentos fallidos por recurso ocupado: 104098
+intentos fallidos por escritoras esperando: 3
+intentos fallidos por CAS: 0
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 7/50 | modo=atomic | politica=escritores | L=1 E=1 K=20 dur_lec_us=500 dur_esc_us=500 | repeticion=2/5
+Comando: ./rw atomic escritores 1 1 20 500 500 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 1
+hebras escritoras: 1
+operaciones por hebra: 20
+operaciones totales: 40
+version final: 20
+doble_version final: 40
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.023592
+tiempo CPU (s): 0.017445
+solicitudes medidas lectoras: 20
+espera promedio lectoras (us): 590.703
+espera maxima lectoras (us): 2394.838
+solicitudes medidas escritoras: 20
+espera promedio escritoras (us): 261.372
+espera maxima escritoras (us): 600.684
+intentos fallidos por recurso ocupado: 98851
+intentos fallidos por escritoras esperando: 4
+intentos fallidos por CAS: 2
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 8/50 | modo=atomic | politica=escritores | L=1 E=1 K=20 dur_lec_us=500 dur_esc_us=500 | repeticion=3/5
+Comando: ./rw atomic escritores 1 1 20 500 500 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 1
+hebras escritoras: 1
+operaciones por hebra: 20
+operaciones totales: 40
+version final: 20
+doble_version final: 40
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.023819
+tiempo CPU (s): 0.019172
+solicitudes medidas lectoras: 20
+espera promedio lectoras (us): 588.552
+espera maxima lectoras (us): 1791.783
+solicitudes medidas escritoras: 20
+espera promedio escritoras (us): 348.758
+espera maxima escritoras (us): 594.594
+intentos fallidos por recurso ocupado: 108912
+intentos fallidos por escritoras esperando: 4
+intentos fallidos por CAS: 1
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 9/50 | modo=atomic | politica=escritores | L=1 E=1 K=20 dur_lec_us=500 dur_esc_us=500 | repeticion=4/5
+Comando: ./rw atomic escritores 1 1 20 500 500 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 1
+hebras escritoras: 1
+operaciones por hebra: 20
+operaciones totales: 40
+version final: 20
+doble_version final: 40
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.023866
+tiempo CPU (s): 0.020588
+solicitudes medidas lectoras: 20
+espera promedio lectoras (us): 586.878
+espera maxima lectoras (us): 2379.479
+solicitudes medidas escritoras: 20
+espera promedio escritoras (us): 421.434
+espera maxima escritoras (us): 673.235
+intentos fallidos por recurso ocupado: 119693
+intentos fallidos por escritoras esperando: 7
+intentos fallidos por CAS: 0
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 10/50 | modo=atomic | politica=escritores | L=1 E=1 K=20 dur_lec_us=500 dur_esc_us=500 | repeticion=5/5
+Comando: ./rw atomic escritores 1 1 20 500 500 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 1
+hebras escritoras: 1
+operaciones por hebra: 20
+operaciones totales: 40
+version final: 20
+doble_version final: 40
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.023765
+tiempo CPU (s): 0.019897
+solicitudes medidas lectoras: 20
+espera promedio lectoras (us): 590.096
+espera maxima lectoras (us): 1760.055
+solicitudes medidas escritoras: 20
+espera promedio escritoras (us): 381.385
+espera maxima escritoras (us): 612.385
+intentos fallidos por recurso ocupado: 111956
+intentos fallidos por escritoras esperando: 35
+intentos fallidos por CAS: 1
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 11/50 | modo=cond | politica=escritores | L=6 E=2 K=100 dur_lec_us=200 dur_esc_us=500 | repeticion=1/5
+Comando: ./rw cond escritores 6 2 100 200 500 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 6
+hebras escritoras: 2
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 6
+correcto: SI
+tiempo real (s): 0.165334
+tiempo CPU (s): 0.044714
+solicitudes medidas lectoras: 600
+espera promedio lectoras (us): 1383.198
+espera maxima lectoras (us): 138491.952
+solicitudes medidas escritoras: 200
+espera promedio escritoras (us): 679.731
+espera maxima escritoras (us): 9513.310
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 12/50 | modo=cond | politica=escritores | L=6 E=2 K=100 dur_lec_us=200 dur_esc_us=500 | repeticion=2/5
+Comando: ./rw cond escritores 6 2 100 200 500 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 6
+hebras escritoras: 2
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 6
+correcto: SI
+tiempo real (s): 0.164274
+tiempo CPU (s): 0.044141
+solicitudes medidas lectoras: 600
+espera promedio lectoras (us): 1374.187
+espera maxima lectoras (us): 137519.244
+solicitudes medidas escritoras: 200
+espera promedio escritoras (us): 687.346
+espera maxima escritoras (us): 7627.916
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 13/50 | modo=cond | politica=escritores | L=6 E=2 K=100 dur_lec_us=200 dur_esc_us=500 | repeticion=3/5
+Comando: ./rw cond escritores 6 2 100 200 500 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 6
+hebras escritoras: 2
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 6
+correcto: SI
+tiempo real (s): 0.173124
+tiempo CPU (s): 0.047844
+solicitudes medidas lectoras: 600
+espera promedio lectoras (us): 1450.333
+espera maxima lectoras (us): 123980.945
+solicitudes medidas escritoras: 200
+espera promedio escritoras (us): 631.877
+espera maxima escritoras (us): 12899.934
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 14/50 | modo=cond | politica=escritores | L=6 E=2 K=100 dur_lec_us=200 dur_esc_us=500 | repeticion=4/5
+Comando: ./rw cond escritores 6 2 100 200 500 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 6
+hebras escritoras: 2
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 6
+correcto: SI
+tiempo real (s): 0.168033
+tiempo CPU (s): 0.048306
+solicitudes medidas lectoras: 600
+espera promedio lectoras (us): 1386.754
+espera maxima lectoras (us): 138958.633
+solicitudes medidas escritoras: 200
+espera promedio escritoras (us): 685.084
+espera maxima escritoras (us): 8304.553
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 15/50 | modo=cond | politica=escritores | L=6 E=2 K=100 dur_lec_us=200 dur_esc_us=500 | repeticion=5/5
+Comando: ./rw cond escritores 6 2 100 200 500 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 6
+hebras escritoras: 2
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 6
+correcto: SI
+tiempo real (s): 0.172367
+tiempo CPU (s): 0.051429
+solicitudes medidas lectoras: 600
+espera promedio lectoras (us): 1444.270
+espera maxima lectoras (us): 130987.437
+solicitudes medidas escritoras: 200
+espera promedio escritoras (us): 655.500
+espera maxima escritoras (us): 10919.406
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 16/50 | modo=atomic | politica=escritores | L=6 E=2 K=100 dur_lec_us=200 dur_esc_us=500 | repeticion=1/5
+Comando: ./rw atomic escritores 6 2 100 200 500 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 6
+hebras escritoras: 2
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 6
+correcto: SI
+tiempo real (s): 0.148970
+tiempo CPU (s): 0.851352
+solicitudes medidas lectoras: 600
+espera promedio lectoras (us): 1209.582
+espera maxima lectoras (us): 120459.760
+solicitudes medidas escritoras: 200
+espera promedio escritoras (us): 602.054
+espera maxima escritoras (us): 5766.510
+intentos fallidos por recurso ocupado: 3060733
+intentos fallidos por escritoras esperando: 4027
+intentos fallidos por CAS: 43
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 17/50 | modo=atomic | politica=escritores | L=6 E=2 K=100 dur_lec_us=200 dur_esc_us=500 | repeticion=2/5
+Comando: ./rw atomic escritores 6 2 100 200 500 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 6
+hebras escritoras: 2
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 6
+correcto: SI
+tiempo real (s): 0.149330
+tiempo CPU (s): 0.836214
+solicitudes medidas lectoras: 600
+espera promedio lectoras (us): 1196.266
+espera maxima lectoras (us): 115844.717
+solicitudes medidas escritoras: 200
+espera promedio escritoras (us): 567.669
+espera maxima escritoras (us): 4592.529
+intentos fallidos por recurso ocupado: 3014838
+intentos fallidos por escritoras esperando: 56564
+intentos fallidos por CAS: 95
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 18/50 | modo=atomic | politica=escritores | L=6 E=2 K=100 dur_lec_us=200 dur_esc_us=500 | repeticion=3/5
+Comando: ./rw atomic escritores 6 2 100 200 500 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 6
+hebras escritoras: 2
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 6
+correcto: SI
+tiempo real (s): 0.149367
+tiempo CPU (s): 0.842499
+solicitudes medidas lectoras: 600
+espera promedio lectoras (us): 1214.514
+espera maxima lectoras (us): 99290.050
+solicitudes medidas escritoras: 200
+espera promedio escritoras (us): 542.920
+espera maxima escritoras (us): 5125.548
+intentos fallidos por recurso ocupado: 2893285
+intentos fallidos por escritoras esperando: 76221
+intentos fallidos por CAS: 190
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 19/50 | modo=atomic | politica=escritores | L=6 E=2 K=100 dur_lec_us=200 dur_esc_us=500 | repeticion=4/5
+Comando: ./rw atomic escritores 6 2 100 200 500 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 6
+hebras escritoras: 2
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 6
+correcto: SI
+tiempo real (s): 0.146870
+tiempo CPU (s): 0.836060
+solicitudes medidas lectoras: 600
+espera promedio lectoras (us): 1189.509
+espera maxima lectoras (us): 117691.626
+solicitudes medidas escritoras: 200
+espera promedio escritoras (us): 586.685
+espera maxima escritoras (us): 4674.299
+intentos fallidos por recurso ocupado: 2978580
+intentos fallidos por escritoras esperando: 10533
+intentos fallidos por CAS: 53
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 20/50 | modo=atomic | politica=escritores | L=6 E=2 K=100 dur_lec_us=200 dur_esc_us=500 | repeticion=5/5
+Comando: ./rw atomic escritores 6 2 100 200 500 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 6
+hebras escritoras: 2
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 6
+correcto: SI
+tiempo real (s): 0.143337
+tiempo CPU (s): 0.817789
+solicitudes medidas lectoras: 600
+espera promedio lectoras (us): 1162.325
+espera maxima lectoras (us): 116322.433
+solicitudes medidas escritoras: 200
+espera promedio escritoras (us): 577.296
+espera maxima escritoras (us): 5121.256
+intentos fallidos por recurso ocupado: 2632421
+intentos fallidos por escritoras esperando: 8463
+intentos fallidos por CAS: 32
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 21/50 | modo=cond | politica=escritores | L=2 E=6 K=100 dur_lec_us=500 dur_esc_us=200 | repeticion=1/5
+Comando: ./rw cond escritores 2 6 100 500 200 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 2
+hebras escritoras: 6
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 600
+doble_version final: 1200
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 2
+correcto: SI
+tiempo real (s): 0.278347
+tiempo CPU (s): 0.124277
+solicitudes medidas lectoras: 200
+espera promedio lectoras (us): 2195.177
+espera maxima lectoras (us): 219850.823
+solicitudes medidas escritoras: 600
+espera promedio escritoras (us): 1769.252
+espera maxima escritoras (us): 9307.287
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 22/50 | modo=cond | politica=escritores | L=2 E=6 K=100 dur_lec_us=500 dur_esc_us=200 | repeticion=2/5
+Comando: ./rw cond escritores 2 6 100 500 200 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 2
+hebras escritoras: 6
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 600
+doble_version final: 1200
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 2
+correcto: SI
+tiempo real (s): 0.279430
+tiempo CPU (s): 0.123931
+solicitudes medidas lectoras: 200
+espera promedio lectoras (us): 2191.635
+espera maxima lectoras (us): 219226.129
+solicitudes medidas escritoras: 600
+espera promedio escritoras (us): 1758.236
+espera maxima escritoras (us): 11462.462
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 23/50 | modo=cond | politica=escritores | L=2 E=6 K=100 dur_lec_us=500 dur_esc_us=200 | repeticion=3/5
+Comando: ./rw cond escritores 2 6 100 500 200 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 2
+hebras escritoras: 6
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 600
+doble_version final: 1200
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 2
+correcto: SI
+tiempo real (s): 0.276619
+tiempo CPU (s): 0.119396
+solicitudes medidas lectoras: 200
+espera promedio lectoras (us): 2172.618
+espera maxima lectoras (us): 217631.397
+solicitudes medidas escritoras: 600
+espera promedio escritoras (us): 1781.056
+espera maxima escritoras (us): 8959.658
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 24/50 | modo=cond | politica=escritores | L=2 E=6 K=100 dur_lec_us=500 dur_esc_us=200 | repeticion=4/5
+Comando: ./rw cond escritores 2 6 100 500 200 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 2
+hebras escritoras: 6
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 600
+doble_version final: 1200
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 2
+correcto: SI
+tiempo real (s): 0.276597
+tiempo CPU (s): 0.119754
+solicitudes medidas lectoras: 200
+espera promedio lectoras (us): 2176.476
+espera maxima lectoras (us): 217997.435
+solicitudes medidas escritoras: 600
+espera promedio escritoras (us): 1783.561
+espera maxima escritoras (us): 7691.554
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 25/50 | modo=cond | politica=escritores | L=2 E=6 K=100 dur_lec_us=500 dur_esc_us=200 | repeticion=5/5
+Comando: ./rw cond escritores 2 6 100 500 200 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 2
+hebras escritoras: 6
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 600
+doble_version final: 1200
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 2
+correcto: SI
+tiempo real (s): 0.276561
+tiempo CPU (s): 0.114640
+solicitudes medidas lectoras: 200
+espera promedio lectoras (us): 2142.617
+espera maxima lectoras (us): 214507.113
+solicitudes medidas escritoras: 600
+espera promedio escritoras (us): 1725.300
+espera maxima escritoras (us): 10674.104
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 26/50 | modo=atomic | politica=escritores | L=2 E=6 K=100 dur_lec_us=500 dur_esc_us=200 | repeticion=1/5
+Comando: ./rw atomic escritores 2 6 100 500 200 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 2
+hebras escritoras: 6
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 600
+doble_version final: 1200
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 2
+correcto: SI
+tiempo real (s): 0.239708
+tiempo CPU (s): 1.209787
+solicitudes medidas lectoras: 200
+espera promedio lectoras (us): 1791.387
+espera maxima lectoras (us): 170790.772
+solicitudes medidas escritoras: 600
+espera promedio escritoras (us): 1408.705
+espera maxima escritoras (us): 14644.509
+intentos fallidos por recurso ocupado: 4443527
+intentos fallidos por escritoras esperando: 39490
+intentos fallidos por CAS: 396
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 27/50 | modo=atomic | politica=escritores | L=2 E=6 K=100 dur_lec_us=500 dur_esc_us=200 | repeticion=2/5
+Comando: ./rw atomic escritores 2 6 100 500 200 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 2
+hebras escritoras: 6
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 600
+doble_version final: 1200
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 2
+correcto: SI
+tiempo real (s): 0.227596
+tiempo CPU (s): 1.136491
+solicitudes medidas lectoras: 200
+espera promedio lectoras (us): 1681.350
+espera maxima lectoras (us): 167676.077
+solicitudes medidas escritoras: 600
+espera promedio escritoras (us): 1323.886
+espera maxima escritoras (us): 9905.567
+intentos fallidos por recurso ocupado: 4088058
+intentos fallidos por escritoras esperando: 1272
+intentos fallidos por CAS: 406
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 28/50 | modo=atomic | politica=escritores | L=2 E=6 K=100 dur_lec_us=500 dur_esc_us=200 | repeticion=3/5
+Comando: ./rw atomic escritores 2 6 100 500 200 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 2
+hebras escritoras: 6
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 600
+doble_version final: 1200
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 2
+correcto: SI
+tiempo real (s): 0.236593
+tiempo CPU (s): 1.196263
+solicitudes medidas lectoras: 200
+espera promedio lectoras (us): 1751.274
+espera maxima lectoras (us): 173203.745
+solicitudes medidas escritoras: 600
+espera promedio escritoras (us): 1396.431
+espera maxima escritoras (us): 9027.836
+intentos fallidos por recurso ocupado: 4270135
+intentos fallidos por escritoras esperando: 876
+intentos fallidos por CAS: 414
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 29/50 | modo=atomic | politica=escritores | L=2 E=6 K=100 dur_lec_us=500 dur_esc_us=200 | repeticion=4/5
+Comando: ./rw atomic escritores 2 6 100 500 200 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 2
+hebras escritoras: 6
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 600
+doble_version final: 1200
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 2
+correcto: SI
+tiempo real (s): 0.238827
+tiempo CPU (s): 1.202478
+solicitudes medidas lectoras: 200
+espera promedio lectoras (us): 1780.920
+espera maxima lectoras (us): 173344.494
+solicitudes medidas escritoras: 600
+espera promedio escritoras (us): 1399.845
+espera maxima escritoras (us): 8519.409
+intentos fallidos por recurso ocupado: 4338831
+intentos fallidos por escritoras esperando: 25860
+intentos fallidos por CAS: 446
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 30/50 | modo=atomic | politica=escritores | L=2 E=6 K=100 dur_lec_us=500 dur_esc_us=200 | repeticion=5/5
+Comando: ./rw atomic escritores 2 6 100 500 200 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 2
+hebras escritoras: 6
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 600
+doble_version final: 1200
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 2
+correcto: SI
+tiempo real (s): 0.227049
+tiempo CPU (s): 1.088179
+solicitudes medidas lectoras: 200
+espera promedio lectoras (us): 1673.329
+espera maxima lectoras (us): 167067.001
+solicitudes medidas escritoras: 600
+espera promedio escritoras (us): 1245.546
+espera maxima escritoras (us): 9736.494
+intentos fallidos por recurso ocupado: 3845382
+intentos fallidos por escritoras esperando: 4188
+intentos fallidos por CAS: 417
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 31/50 | modo=cond | politica=escritores | L=8 E=8 K=10000 dur_lec_us=0 dur_esc_us=0 | repeticion=1/5
+Comando: ./rw cond escritores 8 8 10000 0 0 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 8
+hebras escritoras: 8
+operaciones por hebra: 10000
+operaciones totales: 160000
+version final: 80000
+doble_version final: 160000
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 3
+correcto: SI
+tiempo real (s): 0.321987
+tiempo CPU (s): 0.745998
+solicitudes medidas lectoras: 80000
+espera promedio lectoras (us): 30.612
+espera maxima lectoras (us): 207571.481
+solicitudes medidas escritoras: 80000
+espera promedio escritoras (us): 18.508
+espera maxima escritoras (us): 6206.652
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 32/50 | modo=cond | politica=escritores | L=8 E=8 K=10000 dur_lec_us=0 dur_esc_us=0 | repeticion=2/5
+Comando: ./rw cond escritores 8 8 10000 0 0 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 8
+hebras escritoras: 8
+operaciones por hebra: 10000
+operaciones totales: 160000
+version final: 80000
+doble_version final: 160000
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 3
+correcto: SI
+tiempo real (s): 0.244987
+tiempo CPU (s): 0.607846
+solicitudes medidas lectoras: 80000
+espera promedio lectoras (us): 23.173
+espera maxima lectoras (us): 201712.104
+solicitudes medidas escritoras: 80000
+espera promedio escritoras (us): 17.046
+espera maxima escritoras (us): 5328.117
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 33/50 | modo=cond | politica=escritores | L=8 E=8 K=10000 dur_lec_us=0 dur_esc_us=0 | repeticion=3/5
+Comando: ./rw cond escritores 8 8 10000 0 0 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 8
+hebras escritoras: 8
+operaciones por hebra: 10000
+operaciones totales: 160000
+version final: 80000
+doble_version final: 160000
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 4
+correcto: SI
+tiempo real (s): 0.232022
+tiempo CPU (s): 0.589156
+solicitudes medidas lectoras: 80000
+espera promedio lectoras (us): 21.861
+espera maxima lectoras (us): 191349.511
+solicitudes medidas escritoras: 80000
+espera promedio escritoras (us): 16.357
+espera maxima escritoras (us): 7286.439
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 34/50 | modo=cond | politica=escritores | L=8 E=8 K=10000 dur_lec_us=0 dur_esc_us=0 | repeticion=4/5
+Comando: ./rw cond escritores 8 8 10000 0 0 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 8
+hebras escritoras: 8
+operaciones por hebra: 10000
+operaciones totales: 160000
+version final: 80000
+doble_version final: 160000
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 3
+correcto: SI
+tiempo real (s): 0.234192
+tiempo CPU (s): 0.579340
+solicitudes medidas lectoras: 80000
+espera promedio lectoras (us): 22.149
+espera maxima lectoras (us): 197383.816
+solicitudes medidas escritoras: 80000
+espera promedio escritoras (us): 16.980
+espera maxima escritoras (us): 5914.784
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 35/50 | modo=cond | politica=escritores | L=8 E=8 K=10000 dur_lec_us=0 dur_esc_us=0 | repeticion=5/5
+Comando: ./rw cond escritores 8 8 10000 0 0 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 8
+hebras escritoras: 8
+operaciones por hebra: 10000
+operaciones totales: 160000
+version final: 80000
+doble_version final: 160000
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 3
+correcto: SI
+tiempo real (s): 0.271820
+tiempo CPU (s): 0.648167
+solicitudes medidas lectoras: 80000
+espera promedio lectoras (us): 25.755
+espera maxima lectoras (us): 191761.883
+solicitudes medidas escritoras: 80000
+espera promedio escritoras (us): 16.482
+espera maxima escritoras (us): 5649.269
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 36/50 | modo=atomic | politica=escritores | L=8 E=8 K=10000 dur_lec_us=0 dur_esc_us=0 | repeticion=1/5
+Comando: ./rw atomic escritores 8 8 10000 0 0 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 8
+hebras escritoras: 8
+operaciones por hebra: 10000
+operaciones totales: 160000
+version final: 80000
+doble_version final: 160000
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 5
+correcto: SI
+tiempo real (s): 0.029130
+tiempo CPU (s): 0.256807
+solicitudes medidas lectoras: 80000
+espera promedio lectoras (us): 2.482
+espera maxima lectoras (us): 18498.853
+solicitudes medidas escritoras: 80000
+espera promedio escritoras (us): 1.336
+espera maxima escritoras (us): 678.348
+intentos fallidos por recurso ocupado: 303894
+intentos fallidos por escritoras esperando: 139838
+intentos fallidos por CAS: 126644
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 37/50 | modo=atomic | politica=escritores | L=8 E=8 K=10000 dur_lec_us=0 dur_esc_us=0 | repeticion=2/5
+Comando: ./rw atomic escritores 8 8 10000 0 0 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 8
+hebras escritoras: 8
+operaciones por hebra: 10000
+operaciones totales: 160000
+version final: 80000
+doble_version final: 160000
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 5
+correcto: SI
+tiempo real (s): 0.030150
+tiempo CPU (s): 0.266701
+solicitudes medidas lectoras: 80000
+espera promedio lectoras (us): 2.571
+espera maxima lectoras (us): 18005.525
+solicitudes medidas escritoras: 80000
+espera promedio escritoras (us): 1.297
+espera maxima escritoras (us): 1747.803
+intentos fallidos por recurso ocupado: 305549
+intentos fallidos por escritoras esperando: 149278
+intentos fallidos por CAS: 135694
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 38/50 | modo=atomic | politica=escritores | L=8 E=8 K=10000 dur_lec_us=0 dur_esc_us=0 | repeticion=3/5
+Comando: ./rw atomic escritores 8 8 10000 0 0 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 8
+hebras escritoras: 8
+operaciones por hebra: 10000
+operaciones totales: 160000
+version final: 80000
+doble_version final: 160000
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 5
+correcto: SI
+tiempo real (s): 0.030740
+tiempo CPU (s): 0.266737
+solicitudes medidas lectoras: 80000
+espera promedio lectoras (us): 2.604
+espera maxima lectoras (us): 19897.396
+solicitudes medidas escritoras: 80000
+espera promedio escritoras (us): 1.278
+espera maxima escritoras (us): 515.329
+intentos fallidos por recurso ocupado: 283760
+intentos fallidos por escritoras esperando: 156788
+intentos fallidos por CAS: 111202
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 39/50 | modo=atomic | politica=escritores | L=8 E=8 K=10000 dur_lec_us=0 dur_esc_us=0 | repeticion=4/5
+Comando: ./rw atomic escritores 8 8 10000 0 0 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 8
+hebras escritoras: 8
+operaciones por hebra: 10000
+operaciones totales: 160000
+version final: 80000
+doble_version final: 160000
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 5
+correcto: SI
+tiempo real (s): 0.030639
+tiempo CPU (s): 0.274105
+solicitudes medidas lectoras: 80000
+espera promedio lectoras (us): 2.622
+espera maxima lectoras (us): 18704.347
+solicitudes medidas escritoras: 80000
+espera promedio escritoras (us): 1.376
+espera maxima escritoras (us): 1204.358
+intentos fallidos por recurso ocupado: 290493
+intentos fallidos por escritoras esperando: 153265
+intentos fallidos por CAS: 135530
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 40/50 | modo=atomic | politica=escritores | L=8 E=8 K=10000 dur_lec_us=0 dur_esc_us=0 | repeticion=5/5
+Comando: ./rw atomic escritores 8 8 10000 0 0 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 8
+hebras escritoras: 8
+operaciones por hebra: 10000
+operaciones totales: 160000
+version final: 80000
+doble_version final: 160000
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 5
+correcto: SI
+tiempo real (s): 0.030361
+tiempo CPU (s): 0.261368
+solicitudes medidas lectoras: 80000
+espera promedio lectoras (us): 2.580
+espera maxima lectoras (us): 18980.029
+solicitudes medidas escritoras: 80000
+espera promedio escritoras (us): 1.363
+espera maxima escritoras (us): 969.455
+intentos fallidos por recurso ocupado: 306775
+intentos fallidos por escritoras esperando: 149315
+intentos fallidos por CAS: 128663
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 41/50 | modo=cond | politica=escritores | L=8 E=1 K=200 dur_lec_us=1000 dur_esc_us=100 | repeticion=1/5
+Comando: ./rw cond escritores 8 1 200 1000 100 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 8
+hebras escritoras: 1
+operaciones por hebra: 200
+operaciones totales: 1800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 8
+correcto: SI
+tiempo real (s): 0.488789
+tiempo CPU (s): 0.100465
+solicitudes medidas lectoras: 1600
+espera promedio lectoras (us): 1311.645
+espera maxima lectoras (us): 37778.316
+solicitudes medidas escritoras: 200
+espera promedio escritoras (us): 1204.663
+espera maxima escritoras (us): 1720.438
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 42/50 | modo=cond | politica=escritores | L=8 E=1 K=200 dur_lec_us=1000 dur_esc_us=100 | repeticion=2/5
+Comando: ./rw cond escritores 8 1 200 1000 100 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 8
+hebras escritoras: 1
+operaciones por hebra: 200
+operaciones totales: 1800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 8
+correcto: SI
+tiempo real (s): 0.488153
+tiempo CPU (s): 0.101833
+solicitudes medidas lectoras: 1600
+espera promedio lectoras (us): 1313.029
+espera maxima lectoras (us): 38631.472
+solicitudes medidas escritoras: 200
+espera promedio escritoras (us): 1203.153
+espera maxima escritoras (us): 1724.701
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 43/50 | modo=cond | politica=escritores | L=8 E=1 K=200 dur_lec_us=1000 dur_esc_us=100 | repeticion=3/5
+Comando: ./rw cond escritores 8 1 200 1000 100 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 8
+hebras escritoras: 1
+operaciones por hebra: 200
+operaciones totales: 1800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 8
+correcto: SI
+tiempo real (s): 0.487059
+tiempo CPU (s): 0.098998
+solicitudes medidas lectoras: 1600
+espera promedio lectoras (us): 1313.731
+espera maxima lectoras (us): 32801.494
+solicitudes medidas escritoras: 200
+espera promedio escritoras (us): 1209.999
+espera maxima escritoras (us): 1539.801
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 44/50 | modo=cond | politica=escritores | L=8 E=1 K=200 dur_lec_us=1000 dur_esc_us=100 | repeticion=4/5
+Comando: ./rw cond escritores 8 1 200 1000 100 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 8
+hebras escritoras: 1
+operaciones por hebra: 200
+operaciones totales: 1800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 8
+correcto: SI
+tiempo real (s): 0.486641
+tiempo CPU (s): 0.102057
+solicitudes medidas lectoras: 1600
+espera promedio lectoras (us): 1296.007
+espera maxima lectoras (us): 48131.501
+solicitudes medidas escritoras: 200
+espera promedio escritoras (us): 1186.805
+espera maxima escritoras (us): 1357.044
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 45/50 | modo=cond | politica=escritores | L=8 E=1 K=200 dur_lec_us=1000 dur_esc_us=100 | repeticion=5/5
+Comando: ./rw cond escritores 8 1 200 1000 100 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 8
+hebras escritoras: 1
+operaciones por hebra: 200
+operaciones totales: 1800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 8
+correcto: SI
+tiempo real (s): 0.489718
+tiempo CPU (s): 0.099893
+solicitudes medidas lectoras: 1600
+espera promedio lectoras (us): 1327.856
+espera maxima lectoras (us): 33124.972
+solicitudes medidas escritoras: 200
+espera promedio escritoras (us): 1215.951
+espera maxima escritoras (us): 1332.444
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 46/50 | modo=atomic | politica=escritores | L=8 E=1 K=200 dur_lec_us=1000 dur_esc_us=100 | repeticion=1/5
+Comando: ./rw atomic escritores 8 1 200 1000 100 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 8
+hebras escritoras: 1
+operaciones por hebra: 200
+operaciones totales: 1800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 8
+correcto: SI
+tiempo real (s): 0.385369
+tiempo CPU (s): 1.498092
+solicitudes medidas lectoras: 1600
+espera promedio lectoras (us): 785.591
+espera maxima lectoras (us): 17173.722
+solicitudes medidas escritoras: 200
+espera promedio escritoras (us): 1120.671
+espera maxima escritoras (us): 1340.123
+intentos fallidos por recurso ocupado: 1904431
+intentos fallidos por escritoras esperando: 3560378
+intentos fallidos por CAS: 1452
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 47/50 | modo=atomic | politica=escritores | L=8 E=1 K=200 dur_lec_us=1000 dur_esc_us=100 | repeticion=2/5
+Comando: ./rw atomic escritores 8 1 200 1000 100 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 8
+hebras escritoras: 1
+operaciones por hebra: 200
+operaciones totales: 1800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 8
+correcto: SI
+tiempo real (s): 0.388221
+tiempo CPU (s): 1.476821
+solicitudes medidas lectoras: 1600
+espera promedio lectoras (us): 776.050
+espera maxima lectoras (us): 14627.677
+solicitudes medidas escritoras: 200
+espera promedio escritoras (us): 1105.055
+espera maxima escritoras (us): 1349.127
+intentos fallidos por recurso ocupado: 2058493
+intentos fallidos por escritoras esperando: 3667986
+intentos fallidos por CAS: 1514
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 48/50 | modo=atomic | politica=escritores | L=8 E=1 K=200 dur_lec_us=1000 dur_esc_us=100 | repeticion=3/5
+Comando: ./rw atomic escritores 8 1 200 1000 100 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 8
+hebras escritoras: 1
+operaciones por hebra: 200
+operaciones totales: 1800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 8
+correcto: SI
+tiempo real (s): 0.389962
+tiempo CPU (s): 1.537357
+solicitudes medidas lectoras: 1600
+espera promedio lectoras (us): 815.886
+espera maxima lectoras (us): 17257.995
+solicitudes medidas escritoras: 200
+espera promedio escritoras (us): 1090.143
+espera maxima escritoras (us): 3321.687
+intentos fallidos por recurso ocupado: 1958163
+intentos fallidos por escritoras esperando: 3921162
+intentos fallidos por CAS: 1276
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 49/50 | modo=atomic | politica=escritores | L=8 E=1 K=200 dur_lec_us=1000 dur_esc_us=100 | repeticion=4/5
+Comando: ./rw atomic escritores 8 1 200 1000 100 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 8
+hebras escritoras: 1
+operaciones por hebra: 200
+operaciones totales: 1800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 8
+correcto: SI
+tiempo real (s): 0.390161
+tiempo CPU (s): 1.501336
+solicitudes medidas lectoras: 1600
+espera promedio lectoras (us): 799.068
+espera maxima lectoras (us): 22584.435
+solicitudes medidas escritoras: 200
+espera promedio escritoras (us): 1068.035
+espera maxima escritoras (us): 1442.776
+intentos fallidos por recurso ocupado: 1852218
+intentos fallidos por escritoras esperando: 3629792
+intentos fallidos por CAS: 1336
+exit_status: 0
+
+----------------------------------------------------------------------
+RUN 50/50 | modo=atomic | politica=escritores | L=8 E=1 K=200 dur_lec_us=1000 dur_esc_us=100 | repeticion=5/5
+Comando: ./rw atomic escritores 8 1 200 1000 100 notraza
+----------------------------------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 8
+hebras escritoras: 1
+operaciones por hebra: 200
+operaciones totales: 1800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 8
+correcto: SI
+tiempo real (s): 0.431524
+tiempo CPU (s): 1.866923
+solicitudes medidas lectoras: 1600
+espera promedio lectoras (us): 1000.318
+espera maxima lectoras (us): 42129.428
+solicitudes medidas escritoras: 200
+espera promedio escritoras (us): 1266.275
+espera maxima escritoras (us): 14134.354
+intentos fallidos por recurso ocupado: 1960995
+intentos fallidos por escritoras esperando: 4270430
+intentos fallidos por CAS: 1353
+exit_status: 0
+
+======================================================================
+RESUMEN ESTADISTICO E2 - PROMEDIOS DE CINCO EJECUCIONES
+======================================================================
+Ejecuciones intentadas: 50
+Ejecuciones correctas: 50
+Ejecuciones fallidas: 0
+Bloques RUN encontrados en el archivo: 50
+
+Criterio de agregacion:
+- Cada promedio corresponde a la media aritmetica de las cinco ejecuciones.
+- La espera maxima resumida es la media de los cinco maximos individuales.
+- Para lectoras simultaneas se informa la media de los maximos por ejecucion
+  y el mayor valor observado entre las cinco repeticiones.
+- Los contadores atomicos se promedian entre las cinco ejecuciones.
+
+----------------------------------------------------------------------
+CONFIGURACION: L=1 E=1 K=20 dur_lec_us=500 dur_esc_us=500
+
+Modo: cond escritores
+Ejecuciones registradas: 5/5
+Ejecuciones correctas: 5/5
+Tiempo de pared promedio (s): 0.024060
+Tiempo de CPU promedio (s): 0.000914
+Espera promedio de lectoras (us): 604.915
+Promedio de espera maxima de lectoras (us): 12095.592
+Espera promedio de escritoras (us): 30.138
+Promedio de espera maxima de escritoras (us): 600.352
+Promedio del maximo de lectoras simultaneas: 1.000
+Mayor concurrencia lectora observada en las cinco repeticiones: 1
+
+Modo: atomic escritores
+Ejecuciones registradas: 5/5
+Ejecuciones correctas: 5/5
+Tiempo de pared promedio (s): 0.023722
+Tiempo de CPU promedio (s): 0.019017
+Espera promedio de lectoras (us): 588.099
+Promedio de espera maxima de lectoras (us): 2356.154
+Espera promedio de escritoras (us): 340.927
+Promedio de espera maxima de escritoras (us): 618.017
+Promedio del maximo de lectoras simultaneas: 1.000
+Mayor concurrencia lectora observada en las cinco repeticiones: 1
+Intentos fallidos por recurso ocupado promedio: 108702.0
+Intentos fallidos por escritoras esperando promedio: 10.6
+Intentos fallidos por CAS promedio: 0.8
+Total de intentos fallidos promedio: 108713.4
+
+----------------------------------------------------------------------
+CONFIGURACION: L=6 E=2 K=100 dur_lec_us=200 dur_esc_us=500
+
+Modo: cond escritores
+Ejecuciones registradas: 5/5
+Ejecuciones correctas: 5/5
+Tiempo de pared promedio (s): 0.168626
+Tiempo de CPU promedio (s): 0.047287
+Espera promedio de lectoras (us): 1407.748
+Promedio de espera maxima de lectoras (us): 133987.642
+Espera promedio de escritoras (us): 667.908
+Promedio de espera maxima de escritoras (us): 9853.024
+Promedio del maximo de lectoras simultaneas: 6.000
+Mayor concurrencia lectora observada en las cinco repeticiones: 6
+
+Modo: atomic escritores
+Ejecuciones registradas: 5/5
+Ejecuciones correctas: 5/5
+Tiempo de pared promedio (s): 0.147575
+Tiempo de CPU promedio (s): 0.836783
+Espera promedio de lectoras (us): 1194.439
+Promedio de espera maxima de lectoras (us): 113921.717
+Espera promedio de escritoras (us): 575.325
+Promedio de espera maxima de escritoras (us): 5056.028
+Promedio del maximo de lectoras simultaneas: 6.000
+Mayor concurrencia lectora observada en las cinco repeticiones: 6
+Intentos fallidos por recurso ocupado promedio: 2915971.4
+Intentos fallidos por escritoras esperando promedio: 31161.6
+Intentos fallidos por CAS promedio: 82.6
+Total de intentos fallidos promedio: 2947215.6
+
+----------------------------------------------------------------------
+CONFIGURACION: L=2 E=6 K=100 dur_lec_us=500 dur_esc_us=200
+
+Modo: cond escritores
+Ejecuciones registradas: 5/5
+Ejecuciones correctas: 5/5
+Tiempo de pared promedio (s): 0.277511
+Tiempo de CPU promedio (s): 0.120400
+Espera promedio de lectoras (us): 2175.705
+Promedio de espera maxima de lectoras (us): 217842.579
+Espera promedio de escritoras (us): 1763.481
+Promedio de espera maxima de escritoras (us): 9619.013
+Promedio del maximo de lectoras simultaneas: 2.000
+Mayor concurrencia lectora observada en las cinco repeticiones: 2
+
+Modo: atomic escritores
+Ejecuciones registradas: 5/5
+Ejecuciones correctas: 5/5
+Tiempo de pared promedio (s): 0.233955
+Tiempo de CPU promedio (s): 1.166640
+Espera promedio de lectoras (us): 1735.652
+Promedio de espera maxima de lectoras (us): 170416.418
+Espera promedio de escritoras (us): 1354.883
+Promedio de espera maxima de escritoras (us): 10366.763
+Promedio del maximo de lectoras simultaneas: 2.000
+Mayor concurrencia lectora observada en las cinco repeticiones: 2
+Intentos fallidos por recurso ocupado promedio: 4197186.6
+Intentos fallidos por escritoras esperando promedio: 14337.2
+Intentos fallidos por CAS promedio: 415.8
+Total de intentos fallidos promedio: 4211939.6
+
+----------------------------------------------------------------------
+CONFIGURACION: L=8 E=8 K=10000 dur_lec_us=0 dur_esc_us=0
+
+Modo: cond escritores
+Ejecuciones registradas: 5/5
+Ejecuciones correctas: 5/5
+Tiempo de pared promedio (s): 0.261002
+Tiempo de CPU promedio (s): 0.634101
+Espera promedio de lectoras (us): 24.710
+Promedio de espera maxima de lectoras (us): 197955.759
+Espera promedio de escritoras (us): 17.075
+Promedio de espera maxima de escritoras (us): 6077.052
+Promedio del maximo de lectoras simultaneas: 3.200
+Mayor concurrencia lectora observada en las cinco repeticiones: 4
+
+Modo: atomic escritores
+Ejecuciones registradas: 5/5
+Ejecuciones correctas: 5/5
+Tiempo de pared promedio (s): 0.030204
+Tiempo de CPU promedio (s): 0.265144
+Espera promedio de lectoras (us): 2.572
+Promedio de espera maxima de lectoras (us): 18817.230
+Espera promedio de escritoras (us): 1.330
+Promedio de espera maxima de escritoras (us): 1023.059
+Promedio del maximo de lectoras simultaneas: 5.000
+Mayor concurrencia lectora observada en las cinco repeticiones: 5
+Intentos fallidos por recurso ocupado promedio: 298094.2
+Intentos fallidos por escritoras esperando promedio: 149696.8
+Intentos fallidos por CAS promedio: 127546.6
+Total de intentos fallidos promedio: 575337.6
+
+----------------------------------------------------------------------
+CONFIGURACION: L=8 E=1 K=200 dur_lec_us=1000 dur_esc_us=100
+
+Modo: cond escritores
+Ejecuciones registradas: 5/5
+Ejecuciones correctas: 5/5
+Tiempo de pared promedio (s): 0.488072
+Tiempo de CPU promedio (s): 0.100649
+Espera promedio de lectoras (us): 1312.454
+Promedio de espera maxima de lectoras (us): 38093.551
+Espera promedio de escritoras (us): 1204.114
+Promedio de espera maxima de escritoras (us): 1534.886
+Promedio del maximo de lectoras simultaneas: 8.000
+Mayor concurrencia lectora observada en las cinco repeticiones: 8
+
+Modo: atomic escritores
+Ejecuciones registradas: 5/5
+Ejecuciones correctas: 5/5
+Tiempo de pared promedio (s): 0.397047
+Tiempo de CPU promedio (s): 1.576106
+Espera promedio de lectoras (us): 835.383
+Promedio de espera maxima de lectoras (us): 22754.651
+Espera promedio de escritoras (us): 1130.036
+Promedio de espera maxima de escritoras (us): 4317.613
+Promedio del maximo de lectoras simultaneas: 8.000
+Mayor concurrencia lectora observada en las cinco repeticiones: 8
+Intentos fallidos por recurso ocupado promedio: 1946860.0
+Intentos fallidos por escritoras esperando promedio: 3809949.6
+Intentos fallidos por CAS promedio: 1386.2
+Total de intentos fallidos promedio: 5758195.8
+
