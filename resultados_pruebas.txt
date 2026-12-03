@@ -1,0 +1,3037 @@
+==========================================
+RESULTADOS DE PRUEBAS E1
+Repeticiones por configuracion: 5
+==========================================
+
+##########################################
+CONFIGURACION: L=1 E=1 K=20
+dur_lec_us=500 dur_esc_us=500
+##########################################
+
+------------------------------------------
+Ejecucion 1
+Modo: cond | Politica: lectores
+Repeticion: 1/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 19
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: lectores
+hebras lectoras: 1
+hebras escritoras: 1
+operaciones por hebra: 20
+operaciones totales: 40
+version final: 20
+doble_version final: 40
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.025539
+tiempo CPU (s): 0.002209
+
+------------------------------------------
+Ejecucion 2
+Modo: cond | Politica: lectores
+Repeticion: 2/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 19
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: lectores
+hebras lectoras: 1
+hebras escritoras: 1
+operaciones por hebra: 20
+operaciones totales: 40
+version final: 20
+doble_version final: 40
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.025302
+tiempo CPU (s): 0.001814
+
+------------------------------------------
+Ejecucion 3
+Modo: cond | Politica: lectores
+Repeticion: 3/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 19
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: lectores
+hebras lectoras: 1
+hebras escritoras: 1
+operaciones por hebra: 20
+operaciones totales: 40
+version final: 20
+doble_version final: 40
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.024348
+tiempo CPU (s): 0.001301
+
+------------------------------------------
+Ejecucion 4
+Modo: cond | Politica: lectores
+Repeticion: 4/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 19
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: lectores
+hebras lectoras: 1
+hebras escritoras: 1
+operaciones por hebra: 20
+operaciones totales: 40
+version final: 20
+doble_version final: 40
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.024140
+tiempo CPU (s): 0.001210
+
+------------------------------------------
+Ejecucion 5
+Modo: cond | Politica: lectores
+Repeticion: 5/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 19
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: lectores
+hebras lectoras: 1
+hebras escritoras: 1
+operaciones por hebra: 20
+operaciones totales: 40
+version final: 20
+doble_version final: 40
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.023741
+tiempo CPU (s): 0.000921
+
+------------------------------------------
+Ejecucion 6
+Modo: cond | Politica: escritores
+Repeticion: 1/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 1
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 1
+hebras escritoras: 1
+operaciones por hebra: 20
+operaciones totales: 40
+version final: 20
+doble_version final: 40
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.024058
+tiempo CPU (s): 0.001034
+
+------------------------------------------
+Ejecucion 7
+Modo: cond | Politica: escritores
+Repeticion: 2/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 1
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 1
+hebras escritoras: 1
+operaciones por hebra: 20
+operaciones totales: 40
+version final: 20
+doble_version final: 40
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.024461
+tiempo CPU (s): 0.000960
+
+------------------------------------------
+Ejecucion 8
+Modo: cond | Politica: escritores
+Repeticion: 3/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 1
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 1
+hebras escritoras: 1
+operaciones por hebra: 20
+operaciones totales: 40
+version final: 20
+doble_version final: 40
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.024267
+tiempo CPU (s): 0.001118
+
+------------------------------------------
+Ejecucion 9
+Modo: cond | Politica: escritores
+Repeticion: 4/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 1
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 1
+hebras escritoras: 1
+operaciones por hebra: 20
+operaciones totales: 40
+version final: 20
+doble_version final: 40
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.023882
+tiempo CPU (s): 0.000971
+
+------------------------------------------
+Ejecucion 10
+Modo: cond | Politica: escritores
+Repeticion: 5/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 1
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 1
+hebras escritoras: 1
+operaciones por hebra: 20
+operaciones totales: 40
+version final: 20
+doble_version final: 40
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.024074
+tiempo CPU (s): 0.000965
+
+------------------------------------------
+Ejecucion 11
+Modo: cond | Politica: fifo
+Repeticion: 1/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: fifo
+hebras lectoras: 1
+hebras escritoras: 1
+operaciones por hebra: 20
+operaciones totales: 40
+version final: 20
+doble_version final: 40
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.024880
+tiempo CPU (s): 0.001500
+
+------------------------------------------
+Ejecucion 12
+Modo: cond | Politica: fifo
+Repeticion: 2/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: fifo
+hebras lectoras: 1
+hebras escritoras: 1
+operaciones por hebra: 20
+operaciones totales: 40
+version final: 20
+doble_version final: 40
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.024835
+tiempo CPU (s): 0.001527
+
+------------------------------------------
+Ejecucion 13
+Modo: cond | Politica: fifo
+Repeticion: 3/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: fifo
+hebras lectoras: 1
+hebras escritoras: 1
+operaciones por hebra: 20
+operaciones totales: 40
+version final: 20
+doble_version final: 40
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.025894
+tiempo CPU (s): 0.002189
+
+------------------------------------------
+Ejecucion 14
+Modo: cond | Politica: fifo
+Repeticion: 4/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: fifo
+hebras lectoras: 1
+hebras escritoras: 1
+operaciones por hebra: 20
+operaciones totales: 40
+version final: 20
+doble_version final: 40
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.027874
+tiempo CPU (s): 0.002900
+
+------------------------------------------
+Ejecucion 15
+Modo: cond | Politica: fifo
+Repeticion: 5/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: fifo
+hebras lectoras: 1
+hebras escritoras: 1
+operaciones por hebra: 20
+operaciones totales: 40
+version final: 20
+doble_version final: 40
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.025956
+tiempo CPU (s): 0.001943
+
+------------------------------------------
+Ejecucion 16
+Modo: atomic | Politica: escritores
+Repeticion: 1/5
+------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 1
+hebras escritoras: 1
+operaciones por hebra: 20
+operaciones totales: 40
+version final: 20
+doble_version final: 40
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.023819
+tiempo CPU (s): 0.014613
+intentos fallidos por recurso ocupado: 81447
+intentos fallidos por escritoras esperando: 6
+intentos fallidos por CAS: 3
+
+------------------------------------------
+Ejecucion 17
+Modo: atomic | Politica: escritores
+Repeticion: 2/5
+------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 1
+hebras escritoras: 1
+operaciones por hebra: 20
+operaciones totales: 40
+version final: 20
+doble_version final: 40
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.024074
+tiempo CPU (s): 0.012768
+intentos fallidos por recurso ocupado: 68163
+intentos fallidos por escritoras esperando: 2
+intentos fallidos por CAS: 3
+
+------------------------------------------
+Ejecucion 18
+Modo: atomic | Politica: escritores
+Repeticion: 3/5
+------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 1
+hebras escritoras: 1
+operaciones por hebra: 20
+operaciones totales: 40
+version final: 20
+doble_version final: 40
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.024224
+tiempo CPU (s): 0.012744
+intentos fallidos por recurso ocupado: 68786
+intentos fallidos por escritoras esperando: 3
+intentos fallidos por CAS: 5
+
+------------------------------------------
+Ejecucion 19
+Modo: atomic | Politica: escritores
+Repeticion: 4/5
+------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 1
+hebras escritoras: 1
+operaciones por hebra: 20
+operaciones totales: 40
+version final: 20
+doble_version final: 40
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.024048
+tiempo CPU (s): 0.012942
+intentos fallidos por recurso ocupado: 72551
+intentos fallidos por escritoras esperando: 1
+intentos fallidos por CAS: 3
+
+------------------------------------------
+Ejecucion 20
+Modo: atomic | Politica: escritores
+Repeticion: 5/5
+------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 1
+hebras escritoras: 1
+operaciones por hebra: 20
+operaciones totales: 40
+version final: 20
+doble_version final: 40
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.023859
+tiempo CPU (s): 0.012817
+intentos fallidos por recurso ocupado: 66305
+intentos fallidos por escritoras esperando: 1
+intentos fallidos por CAS: 0
+
+##########################################
+CONFIGURACION: L=6 E=2 K=100
+dur_lec_us=200 dur_esc_us=500
+##########################################
+
+------------------------------------------
+Ejecucion 21
+Modo: cond | Politica: lectores
+Repeticion: 1/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 592
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: lectores
+hebras lectoras: 6
+hebras escritoras: 2
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 6
+correcto: SI
+tiempo real (s): 0.146387
+tiempo CPU (s): 0.009228
+
+------------------------------------------
+Ejecucion 22
+Modo: cond | Politica: lectores
+Repeticion: 2/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 592
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: lectores
+hebras lectoras: 6
+hebras escritoras: 2
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 6
+correcto: SI
+tiempo real (s): 0.147693
+tiempo CPU (s): 0.009766
+
+------------------------------------------
+Ejecucion 23
+Modo: cond | Politica: lectores
+Repeticion: 3/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 576
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: lectores
+hebras lectoras: 6
+hebras escritoras: 2
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 6
+correcto: SI
+tiempo real (s): 0.150960
+tiempo CPU (s): 0.011072
+
+------------------------------------------
+Ejecucion 24
+Modo: cond | Politica: lectores
+Repeticion: 4/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 587
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: lectores
+hebras lectoras: 6
+hebras escritoras: 2
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 6
+correcto: SI
+tiempo real (s): 0.147158
+tiempo CPU (s): 0.009337
+
+------------------------------------------
+Ejecucion 25
+Modo: cond | Politica: lectores
+Repeticion: 5/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 593
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: lectores
+hebras lectoras: 6
+hebras escritoras: 2
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 6
+correcto: SI
+tiempo real (s): 0.146612
+tiempo CPU (s): 0.008670
+
+------------------------------------------
+Ejecucion 26
+Modo: cond | Politica: escritores
+Repeticion: 1/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 28
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 6
+hebras escritoras: 2
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 6
+correcto: SI
+tiempo real (s): 0.170020
+tiempo CPU (s): 0.049909
+
+------------------------------------------
+Ejecucion 27
+Modo: cond | Politica: escritores
+Repeticion: 2/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 28
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 6
+hebras escritoras: 2
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 6
+correcto: SI
+tiempo real (s): 0.170333
+tiempo CPU (s): 0.048255
+
+------------------------------------------
+Ejecucion 28
+Modo: cond | Politica: escritores
+Repeticion: 3/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 15
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 6
+hebras escritoras: 2
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 6
+correcto: SI
+tiempo real (s): 0.169367
+tiempo CPU (s): 0.052093
+
+------------------------------------------
+Ejecucion 29
+Modo: cond | Politica: escritores
+Repeticion: 4/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 14
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 6
+hebras escritoras: 2
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 6
+correcto: SI
+tiempo real (s): 0.172028
+tiempo CPU (s): 0.054725
+
+------------------------------------------
+Ejecucion 30
+Modo: cond | Politica: escritores
+Repeticion: 5/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 34
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 6
+hebras escritoras: 2
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 6
+correcto: SI
+tiempo real (s): 0.171627
+tiempo CPU (s): 0.052784
+
+------------------------------------------
+Ejecucion 31
+Modo: cond | Politica: fifo
+Repeticion: 1/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 400
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: fifo
+hebras lectoras: 6
+hebras escritoras: 2
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 6
+correcto: SI
+tiempo real (s): 0.249537
+tiempo CPU (s): 0.132562
+
+------------------------------------------
+Ejecucion 32
+Modo: cond | Politica: fifo
+Repeticion: 2/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 500
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: fifo
+hebras lectoras: 6
+hebras escritoras: 2
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 6
+correcto: SI
+tiempo real (s): 0.207651
+tiempo CPU (s): 0.101863
+
+------------------------------------------
+Ejecucion 33
+Modo: cond | Politica: fifo
+Repeticion: 3/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 500
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: fifo
+hebras lectoras: 6
+hebras escritoras: 2
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 6
+correcto: SI
+tiempo real (s): 0.207646
+tiempo CPU (s): 0.101456
+
+------------------------------------------
+Ejecucion 34
+Modo: cond | Politica: fifo
+Repeticion: 4/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 401
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: fifo
+hebras lectoras: 6
+hebras escritoras: 2
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 6
+correcto: SI
+tiempo real (s): 0.251567
+tiempo CPU (s): 0.134655
+
+------------------------------------------
+Ejecucion 35
+Modo: cond | Politica: fifo
+Repeticion: 5/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 401
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: fifo
+hebras lectoras: 6
+hebras escritoras: 2
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 6
+correcto: SI
+tiempo real (s): 0.252023
+tiempo CPU (s): 0.134773
+
+------------------------------------------
+Ejecucion 36
+Modo: atomic | Politica: escritores
+Repeticion: 1/5
+------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 6
+hebras escritoras: 2
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 6
+correcto: SI
+tiempo real (s): 0.149738
+tiempo CPU (s): 0.832115
+intentos fallidos por recurso ocupado: 2930519
+intentos fallidos por escritoras esperando: 54699
+intentos fallidos por CAS: 51
+
+------------------------------------------
+Ejecucion 37
+Modo: atomic | Politica: escritores
+Repeticion: 2/5
+------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 6
+hebras escritoras: 2
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 6
+correcto: SI
+tiempo real (s): 0.152007
+tiempo CPU (s): 0.862311
+intentos fallidos por recurso ocupado: 2558627
+intentos fallidos por escritoras esperando: 21101
+intentos fallidos por CAS: 62
+
+------------------------------------------
+Ejecucion 38
+Modo: atomic | Politica: escritores
+Repeticion: 3/5
+------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 6
+hebras escritoras: 2
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 6
+correcto: SI
+tiempo real (s): 0.144618
+tiempo CPU (s): 0.799786
+intentos fallidos por recurso ocupado: 2841909
+intentos fallidos por escritoras esperando: 29519
+intentos fallidos por CAS: 59
+
+------------------------------------------
+Ejecucion 39
+Modo: atomic | Politica: escritores
+Repeticion: 4/5
+------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 6
+hebras escritoras: 2
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 6
+correcto: SI
+tiempo real (s): 0.147588
+tiempo CPU (s): 0.811515
+intentos fallidos por recurso ocupado: 2909038
+intentos fallidos por escritoras esperando: 52618
+intentos fallidos por CAS: 72
+
+------------------------------------------
+Ejecucion 40
+Modo: atomic | Politica: escritores
+Repeticion: 5/5
+------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 6
+hebras escritoras: 2
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 6
+correcto: SI
+tiempo real (s): 0.150201
+tiempo CPU (s): 0.818798
+intentos fallidos por recurso ocupado: 2769338
+intentos fallidos por escritoras esperando: 114277
+intentos fallidos por CAS: 116
+
+##########################################
+CONFIGURACION: L=2 E=6 K=100
+dur_lec_us=500 dur_esc_us=200
+##########################################
+
+------------------------------------------
+Ejecucion 41
+Modo: cond | Politica: lectores
+Repeticion: 1/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 198
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: lectores
+hebras lectoras: 2
+hebras escritoras: 6
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 600
+doble_version final: 1200
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 2
+correcto: SI
+tiempo real (s): 0.264451
+tiempo CPU (s): 0.083282
+
+------------------------------------------
+Ejecucion 42
+Modo: cond | Politica: lectores
+Repeticion: 2/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 198
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: lectores
+hebras lectoras: 2
+hebras escritoras: 6
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 600
+doble_version final: 1200
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 2
+correcto: SI
+tiempo real (s): 0.263067
+tiempo CPU (s): 0.081781
+
+------------------------------------------
+Ejecucion 43
+Modo: cond | Politica: lectores
+Repeticion: 3/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 198
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: lectores
+hebras lectoras: 2
+hebras escritoras: 6
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 600
+doble_version final: 1200
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 2
+correcto: SI
+tiempo real (s): 0.262463
+tiempo CPU (s): 0.081057
+
+------------------------------------------
+Ejecucion 44
+Modo: cond | Politica: lectores
+Repeticion: 4/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 198
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: lectores
+hebras lectoras: 2
+hebras escritoras: 6
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 600
+doble_version final: 1200
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 2
+correcto: SI
+tiempo real (s): 0.270595
+tiempo CPU (s): 0.090187
+
+------------------------------------------
+Ejecucion 45
+Modo: cond | Politica: lectores
+Repeticion: 5/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 198
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: lectores
+hebras lectoras: 2
+hebras escritoras: 6
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 600
+doble_version final: 1200
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 2
+correcto: SI
+tiempo real (s): 0.265277
+tiempo CPU (s): 0.086161
+
+------------------------------------------
+Ejecucion 46
+Modo: cond | Politica: escritores
+Repeticion: 1/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 8
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 2
+hebras escritoras: 6
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 600
+doble_version final: 1200
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 2
+correcto: SI
+tiempo real (s): 0.275604
+tiempo CPU (s): 0.116511
+
+------------------------------------------
+Ejecucion 47
+Modo: cond | Politica: escritores
+Repeticion: 2/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 4
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 2
+hebras escritoras: 6
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 600
+doble_version final: 1200
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 2
+correcto: SI
+tiempo real (s): 0.274688
+tiempo CPU (s): 0.117438
+
+------------------------------------------
+Ejecucion 48
+Modo: cond | Politica: escritores
+Repeticion: 3/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 6
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 2
+hebras escritoras: 6
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 600
+doble_version final: 1200
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 2
+correcto: SI
+tiempo real (s): 0.278601
+tiempo CPU (s): 0.119756
+
+------------------------------------------
+Ejecucion 49
+Modo: cond | Politica: escritores
+Repeticion: 4/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 4
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 2
+hebras escritoras: 6
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 600
+doble_version final: 1200
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 2
+correcto: SI
+tiempo real (s): 0.278419
+tiempo CPU (s): 0.121692
+
+------------------------------------------
+Ejecucion 50
+Modo: cond | Politica: escritores
+Repeticion: 5/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 7
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 2
+hebras escritoras: 6
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 600
+doble_version final: 1200
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 2
+correcto: SI
+tiempo real (s): 0.286493
+tiempo CPU (s): 0.129040
+
+------------------------------------------
+Ejecucion 51
+Modo: cond | Politica: fifo
+Repeticion: 1/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 100
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: fifo
+hebras lectoras: 2
+hebras escritoras: 6
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 600
+doble_version final: 1200
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 2
+correcto: SI
+tiempo real (s): 0.316386
+tiempo CPU (s): 0.160800
+
+------------------------------------------
+Ejecucion 52
+Modo: cond | Politica: fifo
+Repeticion: 2/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 100
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: fifo
+hebras lectoras: 2
+hebras escritoras: 6
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 600
+doble_version final: 1200
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 2
+correcto: SI
+tiempo real (s): 0.318807
+tiempo CPU (s): 0.166064
+
+------------------------------------------
+Ejecucion 53
+Modo: cond | Politica: fifo
+Repeticion: 3/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 100
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: fifo
+hebras lectoras: 2
+hebras escritoras: 6
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 600
+doble_version final: 1200
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 2
+correcto: SI
+tiempo real (s): 0.315395
+tiempo CPU (s): 0.162748
+
+------------------------------------------
+Ejecucion 54
+Modo: cond | Politica: fifo
+Repeticion: 4/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 100
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: fifo
+hebras lectoras: 2
+hebras escritoras: 6
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 600
+doble_version final: 1200
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 2
+correcto: SI
+tiempo real (s): 0.324864
+tiempo CPU (s): 0.172826
+
+------------------------------------------
+Ejecucion 55
+Modo: cond | Politica: fifo
+Repeticion: 5/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 100
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: fifo
+hebras lectoras: 2
+hebras escritoras: 6
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 600
+doble_version final: 1200
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 2
+correcto: SI
+tiempo real (s): 0.324745
+tiempo CPU (s): 0.170839
+
+------------------------------------------
+Ejecucion 56
+Modo: atomic | Politica: escritores
+Repeticion: 1/5
+------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 2
+hebras escritoras: 6
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 600
+doble_version final: 1200
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 2
+correcto: SI
+tiempo real (s): 0.228551
+tiempo CPU (s): 1.049647
+intentos fallidos por recurso ocupado: 3680755
+intentos fallidos por escritoras esperando: 10683
+intentos fallidos por CAS: 419
+
+------------------------------------------
+Ejecucion 57
+Modo: atomic | Politica: escritores
+Repeticion: 2/5
+------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 2
+hebras escritoras: 6
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 600
+doble_version final: 1200
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 2
+correcto: SI
+tiempo real (s): 0.224124
+tiempo CPU (s): 1.106792
+intentos fallidos por recurso ocupado: 4115879
+intentos fallidos por escritoras esperando: 453
+intentos fallidos por CAS: 408
+
+------------------------------------------
+Ejecucion 58
+Modo: atomic | Politica: escritores
+Repeticion: 3/5
+------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 2
+hebras escritoras: 6
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 600
+doble_version final: 1200
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 2
+correcto: SI
+tiempo real (s): 0.232588
+tiempo CPU (s): 1.055157
+intentos fallidos por recurso ocupado: 3893629
+intentos fallidos por escritoras esperando: 3584
+intentos fallidos por CAS: 388
+
+------------------------------------------
+Ejecucion 59
+Modo: atomic | Politica: escritores
+Repeticion: 4/5
+------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 2
+hebras escritoras: 6
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 600
+doble_version final: 1200
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 2
+correcto: SI
+tiempo real (s): 0.230544
+tiempo CPU (s): 1.063236
+intentos fallidos por recurso ocupado: 3948933
+intentos fallidos por escritoras esperando: 7146
+intentos fallidos por CAS: 338
+
+------------------------------------------
+Ejecucion 60
+Modo: atomic | Politica: escritores
+Repeticion: 5/5
+------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 2
+hebras escritoras: 6
+operaciones por hebra: 100
+operaciones totales: 800
+version final: 600
+doble_version final: 1200
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 2
+correcto: SI
+tiempo real (s): 0.234834
+tiempo CPU (s): 1.111220
+intentos fallidos por recurso ocupado: 4013726
+intentos fallidos por escritoras esperando: 7380
+intentos fallidos por CAS: 370
+
+##########################################
+CONFIGURACION: L=8 E=8 K=100
+dur_lec_us=0 dur_esc_us=0
+##########################################
+
+------------------------------------------
+Ejecucion 61
+Modo: cond | Politica: lectores
+Repeticion: 1/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: lectores
+hebras lectoras: 8
+hebras escritoras: 8
+operaciones por hebra: 100
+operaciones totales: 1600
+version final: 800
+doble_version final: 1600
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 2
+correcto: SI
+tiempo real (s): 0.001070
+tiempo CPU (s): 0.001472
+
+------------------------------------------
+Ejecucion 62
+Modo: cond | Politica: lectores
+Repeticion: 2/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 204
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: lectores
+hebras lectoras: 8
+hebras escritoras: 8
+operaciones por hebra: 100
+operaciones totales: 1600
+version final: 800
+doble_version final: 1600
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 2
+correcto: SI
+tiempo real (s): 0.003591
+tiempo CPU (s): 0.006997
+
+------------------------------------------
+Ejecucion 63
+Modo: cond | Politica: lectores
+Repeticion: 3/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: lectores
+hebras lectoras: 8
+hebras escritoras: 8
+operaciones por hebra: 100
+operaciones totales: 1600
+version final: 800
+doble_version final: 1600
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.000890
+tiempo CPU (s): 0.001344
+
+------------------------------------------
+Ejecucion 64
+Modo: cond | Politica: lectores
+Repeticion: 4/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: lectores
+hebras lectoras: 8
+hebras escritoras: 8
+operaciones por hebra: 100
+operaciones totales: 1600
+version final: 800
+doble_version final: 1600
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.001270
+tiempo CPU (s): 0.001294
+
+------------------------------------------
+Ejecucion 65
+Modo: cond | Politica: lectores
+Repeticion: 5/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: lectores
+hebras lectoras: 8
+hebras escritoras: 8
+operaciones por hebra: 100
+operaciones totales: 1600
+version final: 800
+doble_version final: 1600
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.001835
+tiempo CPU (s): 0.001835
+
+------------------------------------------
+Ejecucion 66
+Modo: cond | Politica: escritores
+Repeticion: 1/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 8
+hebras escritoras: 8
+operaciones por hebra: 100
+operaciones totales: 1600
+version final: 800
+doble_version final: 1600
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.001521
+tiempo CPU (s): 0.001554
+
+------------------------------------------
+Ejecucion 67
+Modo: cond | Politica: escritores
+Repeticion: 2/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 8
+hebras escritoras: 8
+operaciones por hebra: 100
+operaciones totales: 1600
+version final: 800
+doble_version final: 1600
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.001912
+tiempo CPU (s): 0.002032
+
+------------------------------------------
+Ejecucion 68
+Modo: cond | Politica: escritores
+Repeticion: 3/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 8
+hebras escritoras: 8
+operaciones por hebra: 100
+operaciones totales: 1600
+version final: 800
+doble_version final: 1600
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.002248
+tiempo CPU (s): 0.002283
+
+------------------------------------------
+Ejecucion 69
+Modo: cond | Politica: escritores
+Repeticion: 4/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 8
+hebras escritoras: 8
+operaciones por hebra: 100
+operaciones totales: 1600
+version final: 800
+doble_version final: 1600
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.001914
+tiempo CPU (s): 0.002232
+
+------------------------------------------
+Ejecucion 70
+Modo: cond | Politica: escritores
+Repeticion: 5/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 8
+hebras escritoras: 8
+operaciones por hebra: 100
+operaciones totales: 1600
+version final: 800
+doble_version final: 1600
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.003095
+tiempo CPU (s): 0.003314
+
+------------------------------------------
+Ejecucion 71
+Modo: cond | Politica: fifo
+Repeticion: 1/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: fifo
+hebras lectoras: 8
+hebras escritoras: 8
+operaciones por hebra: 100
+operaciones totales: 1600
+version final: 800
+doble_version final: 1600
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.001947
+tiempo CPU (s): 0.001975
+
+------------------------------------------
+Ejecucion 72
+Modo: cond | Politica: fifo
+Repeticion: 2/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 456
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: fifo
+hebras lectoras: 8
+hebras escritoras: 8
+operaciones por hebra: 100
+operaciones totales: 1600
+version final: 800
+doble_version final: 1600
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.001532
+tiempo CPU (s): 0.001806
+
+------------------------------------------
+Ejecucion 73
+Modo: cond | Politica: fifo
+Repeticion: 3/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 235
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: fifo
+hebras lectoras: 8
+hebras escritoras: 8
+operaciones por hebra: 100
+operaciones totales: 1600
+version final: 800
+doble_version final: 1600
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.001399
+tiempo CPU (s): 0.001638
+
+------------------------------------------
+Ejecucion 74
+Modo: cond | Politica: fifo
+Repeticion: 4/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 100
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: fifo
+hebras lectoras: 8
+hebras escritoras: 8
+operaciones por hebra: 100
+operaciones totales: 1600
+version final: 800
+doble_version final: 1600
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.002368
+tiempo CPU (s): 0.002618
+
+------------------------------------------
+Ejecucion 75
+Modo: cond | Politica: fifo
+Repeticion: 5/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 71
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: fifo
+hebras lectoras: 8
+hebras escritoras: 8
+operaciones por hebra: 100
+operaciones totales: 1600
+version final: 800
+doble_version final: 1600
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.002051
+tiempo CPU (s): 0.002241
+
+------------------------------------------
+Ejecucion 76
+Modo: atomic | Politica: escritores
+Repeticion: 1/5
+------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 8
+hebras escritoras: 8
+operaciones por hebra: 100
+operaciones totales: 1600
+version final: 800
+doble_version final: 1600
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.001037
+tiempo CPU (s): 0.001031
+intentos fallidos por recurso ocupado: 0
+intentos fallidos por escritoras esperando: 0
+intentos fallidos por CAS: 0
+
+------------------------------------------
+Ejecucion 77
+Modo: atomic | Politica: escritores
+Repeticion: 2/5
+------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 8
+hebras escritoras: 8
+operaciones por hebra: 100
+operaciones totales: 1600
+version final: 800
+doble_version final: 1600
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.002352
+tiempo CPU (s): 0.002228
+intentos fallidos por recurso ocupado: 0
+intentos fallidos por escritoras esperando: 0
+intentos fallidos por CAS: 0
+
+------------------------------------------
+Ejecucion 78
+Modo: atomic | Politica: escritores
+Repeticion: 3/5
+------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 8
+hebras escritoras: 8
+operaciones por hebra: 100
+operaciones totales: 1600
+version final: 800
+doble_version final: 1600
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.002211
+tiempo CPU (s): 0.002303
+intentos fallidos por recurso ocupado: 0
+intentos fallidos por escritoras esperando: 0
+intentos fallidos por CAS: 0
+
+------------------------------------------
+Ejecucion 79
+Modo: atomic | Politica: escritores
+Repeticion: 4/5
+------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 8
+hebras escritoras: 8
+operaciones por hebra: 100
+operaciones totales: 1600
+version final: 800
+doble_version final: 1600
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.001560
+tiempo CPU (s): 0.001598
+intentos fallidos por recurso ocupado: 0
+intentos fallidos por escritoras esperando: 0
+intentos fallidos por CAS: 0
+
+------------------------------------------
+Ejecucion 80
+Modo: atomic | Politica: escritores
+Repeticion: 5/5
+------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 8
+hebras escritoras: 8
+operaciones por hebra: 100
+operaciones totales: 1600
+version final: 800
+doble_version final: 1600
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 1
+correcto: SI
+tiempo real (s): 0.001175
+tiempo CPU (s): 0.001236
+intentos fallidos por recurso ocupado: 0
+intentos fallidos por escritoras esperando: 0
+intentos fallidos por CAS: 0
+
+##########################################
+CONFIGURACION: L=8 E=1 K=200
+dur_lec_us=1000 dur_esc_us=100
+##########################################
+
+------------------------------------------
+Ejecucion 81
+Modo: cond | Politica: lectores
+Repeticion: 1/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 1592
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: lectores
+hebras lectoras: 8
+hebras escritoras: 1
+operaciones por hebra: 200
+operaciones totales: 1800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 8
+correcto: SI
+tiempo real (s): 0.258728
+tiempo CPU (s): 0.016091
+
+------------------------------------------
+Ejecucion 82
+Modo: cond | Politica: lectores
+Repeticion: 2/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 1593
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: lectores
+hebras lectoras: 8
+hebras escritoras: 1
+operaciones por hebra: 200
+operaciones totales: 1800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 8
+correcto: SI
+tiempo real (s): 0.254469
+tiempo CPU (s): 0.015565
+
+------------------------------------------
+Ejecucion 83
+Modo: cond | Politica: lectores
+Repeticion: 3/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 1592
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: lectores
+hebras lectoras: 8
+hebras escritoras: 1
+operaciones por hebra: 200
+operaciones totales: 1800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 8
+correcto: SI
+tiempo real (s): 0.251076
+tiempo CPU (s): 0.014778
+
+------------------------------------------
+Ejecucion 84
+Modo: cond | Politica: lectores
+Repeticion: 4/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 1592
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: lectores
+hebras lectoras: 8
+hebras escritoras: 1
+operaciones por hebra: 200
+operaciones totales: 1800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 8
+correcto: SI
+tiempo real (s): 0.253109
+tiempo CPU (s): 0.015141
+
+------------------------------------------
+Ejecucion 85
+Modo: cond | Politica: lectores
+Repeticion: 5/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 1592
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: lectores
+hebras lectoras: 8
+hebras escritoras: 1
+operaciones por hebra: 200
+operaciones totales: 1800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 8
+correcto: SI
+tiempo real (s): 0.254272
+tiempo CPU (s): 0.015395
+
+------------------------------------------
+Ejecucion 86
+Modo: cond | Politica: escritores
+Repeticion: 1/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 210
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 8
+hebras escritoras: 1
+operaciones por hebra: 200
+operaciones totales: 1800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 8
+correcto: SI
+tiempo real (s): 0.492253
+tiempo CPU (s): 0.106797
+
+------------------------------------------
+Ejecucion 87
+Modo: cond | Politica: escritores
+Repeticion: 2/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 203
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 8
+hebras escritoras: 1
+operaciones por hebra: 200
+operaciones totales: 1800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 8
+correcto: SI
+tiempo real (s): 0.479014
+tiempo CPU (s): 0.105336
+
+------------------------------------------
+Ejecucion 88
+Modo: cond | Politica: escritores
+Repeticion: 3/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 208
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 8
+hebras escritoras: 1
+operaciones por hebra: 200
+operaciones totales: 1800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 8
+correcto: SI
+tiempo real (s): 0.484749
+tiempo CPU (s): 0.102564
+
+------------------------------------------
+Ejecucion 89
+Modo: cond | Politica: escritores
+Repeticion: 4/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 211
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 8
+hebras escritoras: 1
+operaciones por hebra: 200
+operaciones totales: 1800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 8
+correcto: SI
+tiempo real (s): 0.484815
+tiempo CPU (s): 0.105369
+
+------------------------------------------
+Ejecucion 90
+Modo: cond | Politica: escritores
+Repeticion: 5/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 230
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 0
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: escritores
+hebras lectoras: 8
+hebras escritoras: 1
+operaciones por hebra: 200
+operaciones totales: 1800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 8
+correcto: SI
+tiempo real (s): 0.491066
+tiempo CPU (s): 0.113953
+
+------------------------------------------
+Ejecucion 91
+Modo: cond | Politica: fifo
+Repeticion: 1/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 1400
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: fifo
+hebras lectoras: 8
+hebras escritoras: 1
+operaciones por hebra: 200
+operaciones totales: 1800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 8
+correcto: SI
+tiempo real (s): 0.373909
+tiempo CPU (s): 0.197721
+
+------------------------------------------
+Ejecucion 92
+Modo: cond | Politica: fifo
+Repeticion: 2/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 1400
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: fifo
+hebras lectoras: 8
+hebras escritoras: 1
+operaciones por hebra: 200
+operaciones totales: 1800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 8
+correcto: SI
+tiempo real (s): 0.377320
+tiempo CPU (s): 0.207187
+
+------------------------------------------
+Ejecucion 93
+Modo: cond | Politica: fifo
+Repeticion: 3/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 1400
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: fifo
+hebras lectoras: 8
+hebras escritoras: 1
+operaciones por hebra: 200
+operaciones totales: 1800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 8
+correcto: SI
+tiempo real (s): 0.382072
+tiempo CPU (s): 0.212083
+
+------------------------------------------
+Ejecucion 94
+Modo: cond | Politica: fifo
+Repeticion: 4/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 1400
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: fifo
+hebras lectoras: 8
+hebras escritoras: 1
+operaciones por hebra: 200
+operaciones totales: 1800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 8
+correcto: SI
+tiempo real (s): 0.370748
+tiempo CPU (s): 0.196533
+
+------------------------------------------
+Ejecucion 95
+Modo: cond | Politica: fifo
+Repeticion: 5/5
+------------------------------------------
+
+--- Evidencia de politicas ---
+Lectores: lectoras que entraron mientras habia escritoras pendientes: 0
+Escritores: lectoras que pidieron mientras habia escritoras pendientes: 0
+FIFO: lectoras que entraron mientras otra lectora estaba activa: 1400
+politica_ok: SI
+La traza cumple las reglas de admision.
+
+--- Resumen de ejecucion ---
+modo: cond
+politica: fifo
+hebras lectoras: 8
+hebras escritoras: 1
+operaciones por hebra: 200
+operaciones totales: 1800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 8
+correcto: SI
+tiempo real (s): 0.373799
+tiempo CPU (s): 0.202343
+
+------------------------------------------
+Ejecucion 96
+Modo: atomic | Politica: escritores
+Repeticion: 1/5
+------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 8
+hebras escritoras: 1
+operaciones por hebra: 200
+operaciones totales: 1800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 8
+correcto: SI
+tiempo real (s): 0.299448
+tiempo CPU (s): 0.697594
+intentos fallidos por recurso ocupado: 1145930
+intentos fallidos por escritoras esperando: 1188987
+intentos fallidos por CAS: 260
+
+------------------------------------------
+Ejecucion 97
+Modo: atomic | Politica: escritores
+Repeticion: 2/5
+------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 8
+hebras escritoras: 1
+operaciones por hebra: 200
+operaciones totales: 1800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 8
+correcto: SI
+tiempo real (s): 0.300587
+tiempo CPU (s): 0.689831
+intentos fallidos por recurso ocupado: 1147116
+intentos fallidos por escritoras esperando: 1189366
+intentos fallidos por CAS: 237
+
+------------------------------------------
+Ejecucion 98
+Modo: atomic | Politica: escritores
+Repeticion: 3/5
+------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 8
+hebras escritoras: 1
+operaciones por hebra: 200
+operaciones totales: 1800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 8
+correcto: SI
+tiempo real (s): 0.287318
+tiempo CPU (s): 0.575712
+intentos fallidos por recurso ocupado: 1086174
+intentos fallidos por escritoras esperando: 855966
+intentos fallidos por CAS: 243
+
+------------------------------------------
+Ejecucion 99
+Modo: atomic | Politica: escritores
+Repeticion: 4/5
+------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 8
+hebras escritoras: 1
+operaciones por hebra: 200
+operaciones totales: 1800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 8
+correcto: SI
+tiempo real (s): 0.312475
+tiempo CPU (s): 0.780789
+intentos fallidos por recurso ocupado: 1111983
+intentos fallidos por escritoras esperando: 1367638
+intentos fallidos por CAS: 260
+
+------------------------------------------
+Ejecucion 100
+Modo: atomic | Politica: escritores
+Repeticion: 5/5
+------------------------------------------
+
+--- Resumen de ejecucion ---
+modo: atomic
+politica: escritores
+hebras lectoras: 8
+hebras escritoras: 1
+operaciones por hebra: 200
+operaciones totales: 1800
+version final: 200
+doble_version final: 400
+inconsistencias de lectura: 0
+conflictos de exclusion: 0
+lectoras dentro al finalizar: 0
+escritoras dentro al finalizar: 0
+maximo de lectoras simultaneas: 8
+correcto: SI
+tiempo real (s): 0.294943
+tiempo CPU (s): 0.646983
+intentos fallidos por recurso ocupado: 1132436
+intentos fallidos por escritoras esperando: 1053296
+intentos fallidos por CAS: 245
+
+==========================================
+RESUMEN GLOBAL
+==========================================
+Total de ejecuciones: 100
+Ejecuciones exitosas: 100
+Ejecuciones fallidas: 0
+==========================================
